@@ -1,0 +1,6 @@
+.footer-list {
+  list-style-type: disc;
+  padding-left: 1.25rem; /* ml-5 */
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}

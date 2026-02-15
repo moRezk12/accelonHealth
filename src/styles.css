@@ -1,0 +1,72 @@
+/* You can add global styles to this file, and also import other style files */
+
+
+/* Tailwind */
+@import "tailwindcss";
+
+/*   font-family: 'Poppins', sans-serif; */
+
+
+/* :root {
+  --primary-color: #0077c7;
+  --secondary-color: #1c2560;
+  --light-color: #f8f8f8;
+  --dark-color: #333333;
+  --max-width: 1280px;
+  --border-radius: 8px;
+} */
+
+
+
+* {
+  /* margin: 0; */
+  /* padding: 0; */
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFFFFF !important;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+@media (min-width: 1280px) {
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+}
+
+section {
+  padding-top: 46px;
+  padding-bottom: 46px;
+}
+
+@media (min-width: 1280px) {
+  section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+}

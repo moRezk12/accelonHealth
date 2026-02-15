@@ -1,0 +1,20 @@
+<!-- <div class="p-10 text-center">
+  <button (click)="switchLang('en')">EN</button>
+  <button (click)="switchLang('ar')">AR</button>
+
+  <h1>{{ t.instant('HOME') }}</h1>
+</div> -->
+
+
+<app-header></app-header>
+
+<router-outlet></router-outlet>
+<app-footer></app-footer>
+@if(showScrollButton()){
+
+<button id="scrollToTopButton"
+  class=" animate-bounce fixed bottom-16 right-12 z-[9999999999]  bg-[#0078C7] text-white font-bold w-[40px] h-[40px] rounded-full cursor-pointer "
+  (click)="scrollToTop()">
+  <i class="fas fa-arrow-up"></i>
+</button>
+}
