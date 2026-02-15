@@ -10,7 +10,7 @@ import {
   withEventReplay,
 } from '@angular/platform-browser';
 import { provideHttpClient } from '@angular/common/http';
-
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {
   TranslateModule,
   TranslateLoader,
@@ -26,6 +26,7 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     provideClientHydration(withEventReplay()),
     provideHttpClient(),
+    importProvidersFrom(BrowserAnimationsModule),
 
     importProvidersFrom(
       TranslateModule.forRoot({
