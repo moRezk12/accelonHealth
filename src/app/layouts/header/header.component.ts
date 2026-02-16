@@ -17,7 +17,7 @@ export class HeaderComponent {
     {
       label: 'Outsourcing Services',
       dropdown: [
-        { label: 'Revenue cycle management', url: '/revenue' },
+        { label: 'Revenue cycle management', url: '/revenue-cycle-management' },
         { label: 'Healthcare consulting', url: '/healthcare-consulting' },
         { label: 'Medical contact center', url: '/medical-contact-center' },
       ],
